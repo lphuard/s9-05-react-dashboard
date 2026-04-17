@@ -74,3 +74,4 @@ React dashboard for the Sotto platform as specified in task S9-05.
 
 The dashboard provides operators with real-time visibility into event preparation status, enrichment coverage, and core metrics as specified in the requirements. All acceptance criteria have been met while staying within the defined scope constraints.
 <!-- Empty commit -->
+<!-- PR marker -->
